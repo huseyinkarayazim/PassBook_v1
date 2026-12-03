@@ -11,8 +11,8 @@ namespace PassBook
     internal class Security
     {
 
-        private const string initVector = "lu08veji530t48u2";     // Change this string what ever you want
-        private const string passPhrase = "z2dfc4d738504886890z"; // Change this string what ever you want
+        private const string initVector = "111111111111";     // Change this string what ever you want
+        private const string passPhrase = "2222222222222222"; // Change this string what ever you want
         private const int keysize = 256;
 
         public static string Encrypt(string plainText)
